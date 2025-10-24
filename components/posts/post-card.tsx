@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { Post } from "@/lib/wordpress.d";
+import { Post } from "@/types/wordpress";
 import { cn } from "@/lib/utils";
 
 import {
@@ -59,7 +59,7 @@ export async function PostCard({ post }: { post: Post }) {
           dangerouslySetInnerHTML={{
             __html: post.excerpt?.rendered
               ? post.excerpt.rendered.split(" ").slice(0, 12).join(" ").trim() +
-                "..."
+              "..."
               : "No excerpt available",
           }}
         ></div>

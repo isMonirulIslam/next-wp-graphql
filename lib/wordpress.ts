@@ -10,7 +10,7 @@ import type {
   Page,
   Author,
   FeaturedMedia,
-} from "./wordpress.d";
+} from "@/types/wordpress";
 
 const baseUrl = process.env.WORDPRESS_URL;
 
